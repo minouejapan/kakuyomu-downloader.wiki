@@ -2,6 +2,8 @@ Welcome to the kakuyomu-downloader wiki!
 
   カクヨム小説ダウンローダー[kakuyomudl]
 
+  4.0 2024/07/11  Lazarusに移植した上でLazarus/Delphiどちらでもビルド出来るようにした
+
   3.3 2024/03/18  挿絵画像のURL抽出が不完全だった不具合を修正した  
                   本文の最初が挿絵の場合に本文を抽出出来ない不具合を修正した  
                   本文中のURLをリンク化する処理を廃止した  
